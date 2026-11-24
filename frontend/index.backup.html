@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ISH TOP — Ish va imkoniyatlar</title>
+<style>
+:root{--bg:#080d18;--panel:#111d30;--panel2:#14243b;--line:#263b59;--blue:#2878ff;--blue2:#4b9bff;--text:#f2f6ff;--muted:#9aacc7;--green:#35d39a;--red:#ff727e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px Inter,system-ui,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1450px;margin:auto;padding:0 5.7%}
+header{height:76px;background:#101b2d;border-bottom:1px solid #253650;display:flex;align-items:center;position:sticky;top:0;z-index:5}.nav{display:flex;align-items:center;justify-content:space-between;width:100%}.brand-tools{display:flex;align-items:center;gap:14px;flex-shrink:0}.logo{font-size:29px;font-weight:850;letter-spacing:-1.5px}.logo span{color:var(--blue2)}.navlinks{display:flex;gap:27px;align-items:center}.navlinks a{color:#d1def1;text-decoration:none}.navlinks a:hover{color:#70adff}.navright{display:flex;gap:10px}.btn{border:1px solid var(--line);background:#172740;color:white;padding:11px 17px;border-radius:10px;font-weight:700}.btn:hover{filter:brightness(1.15)}.primary{background:var(--blue);border-color:var(--blue);box-shadow:0 7px 20px #1767e83b}.ghost{background:transparent}.small{padding:8px 12px;font-size:13px}
+.hero{min-height:555px;padding:80px 0 65px;background:radial-gradient(ellipse at 80% 10%,#183d72 0,transparent 54%),linear-gradient(110deg,#080d18,#0b1930 75%,#102c55)}.hero h1{font-size:clamp(42px,5.5vw,68px);line-height:1.12;letter-spacing:-2.8px;margin:0 0 17px;max-width:800px}.hero h1 span{color:#438fff}.hero p{color:#b1c2da;font-size:17px;margin:0 0 25px}.search{display:grid;grid-template-columns:1.4fr 1fr auto;gap:8px;background:#fff;border-radius:14px;padding:9px;max-width:1080px;box-shadow:0 18px 55px #0005}.search input,.search select{border:0;outline:0;background:white;color:#334155;padding:13px;width:100%;min-width:0}.search .btn{padding:0 25px}.searchpart{display:flex;align-items:center;border-right:1px solid #e5eaf1;padding:0 8px}.stats{display:flex;gap:48px;margin-top:35px}.stats b{font-size:27px;display:block}.stats span{font-size:13px;color:#9db2d0}.section{padding:45px 0 70px}.secthead{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.secthead h2{font-size:29px;margin:0 0 6px}.secthead p{margin:0;color:var(--muted)}.vacancies{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.vacancy,.panel{background:linear-gradient(145deg,#111e32,#0e192a);border:1px solid var(--line);border-radius:15px;padding:21px}.vacancy h3{font-size:19px;margin:0 0 12px}.company{color:#68aaff;margin-bottom:10px}.muted{color:var(--muted)}.line{margin:8px 0;color:#b3c4dc}.salary{font-weight:800;color:#45d69e;font-size:18px;margin:12px 0}.pill{display:inline-block;padding:6px 10px;border-radius:7px;background:#203957;color:#a9ceff;font-size:12px}.vacancy p{color:#b6c5d9;line-height:1.5}.vacancy .btn{width:100%;margin-top:12px}.feature{margin:0 0 70px;padding:28px;border:1px solid #2a4c7b;background:linear-gradient(110deg,#102849,#101b2d);border-radius:18px;display:flex;justify-content:space-between;align-items:center;gap:20px}.feature h2{margin:0 0 8px}.feature p{margin:0;color:var(--muted)}
+footer{border-top:1px solid #1e2d43;padding:25px 0;color:#778ba8;font-size:13px}.hidden{display:none!important}
+.view{padding:38px 0 75px;min-height:75vh}.viewhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}.viewhead h1{margin:0;font-size:30px}.grid2{display:grid;grid-template-columns:280px 1fr;gap:20px}.side{height:max-content}.side button{display:block;width:100%;text-align:left;margin:5px 0;background:transparent;border:0;color:#c6d4e8;padding:12px;border-radius:9px}.side button.active,.side button:hover{background:#1b3456;color:white}.content{min-width:0}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field label{display:block;font-size:12px;color:#aebed3;margin-bottom:7px}.field input,.field select,.field textarea,.fullinput{width:100%;background:#091322;color:white;border:1px solid #2b405e;border-radius:9px;padding:12px;outline:0}.field textarea{min-height:90px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:#438fff}.full{grid-column:1/-1}.profiletop{display:flex;align-items:center;gap:16px;margin-bottom:20px}.avatar{width:58px;height:58px;border-radius:16px;background:linear-gradient(140deg,#276fc8,#19365b);display:grid;place-items:center;font-size:22px;font-weight:800}.profiletop h2{margin:0 0 4px}.progress{height:8px;background:#26374e;border-radius:9px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#2878ff,#43d5e8);width:65%}
+.list{display:grid;gap:12px}.personrow,.approw{display:flex;align-items:center;gap:14px;padding:15px;border:1px solid var(--line);border-radius:12px;background:#101c2e}.personrow .grow,.approw .grow{flex:1;min-width:0}.personrow h3,.approw h3{margin:0 0 5px;font-size:16px}.personrow p,.approw p{margin:0;color:var(--muted);font-size:13px}.chatlayout{display:grid;grid-template-columns:300px 1fr;min-height:510px;border:1px solid var(--line);border-radius:15px;overflow:hidden;background:#0e192a}.chatlist{border-right:1px solid var(--line)}.chatlist h3{padding:16px;margin:0;border-bottom:1px solid var(--line)}.chatcontact{padding:14px;border-bottom:1px solid #1e2c42;cursor:pointer}.chatcontact.active,.chatcontact:hover{background:#172b47}.chatcontact b{display:block}.chatcontact small{color:var(--muted)}.chatwindow{display:flex;flex-direction:column;min-width:0}.chatbar{padding:16px;border-bottom:1px solid var(--line);font-weight:700}.messages{padding:18px;display:flex;flex-direction:column;gap:10px;flex:1;overflow:auto;max-height:390px}.bubble{max-width:75%;padding:11px 14px;border-radius:13px;background:#1a2b43;color:#e6eefb;line-height:1.45}.bubble.mine{align-self:flex-end;background:#1e62c6}.bubble small{display:block;color:#b7c8df;font-size:10px;margin-top:4px}.sendrow{display:flex;gap:8px;padding:13px;border-top:1px solid var(--line)}.sendrow input{flex:1;min-width:0;background:#091322;color:white;border:1px solid var(--line);border-radius:9px;padding:12px}.notice{padding:13px;border:1px solid #5b4c27;background:#302817;color:#f4d99b;border-radius:10px;font-size:13px;margin-bottom:15px}.empty{padding:30px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:12px}
+.modalback{position:fixed;inset:0;background:#02050bdc;display:none;place-items:center;padding:18px;z-index:20}.modalback.show{display:grid}.modal{width:min(500px,100%);background:#111e32;border:1px solid #345078;border-radius:17px;padding:25px;max-height:90vh;overflow:auto}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h2{margin:0}.close{border:0;background:none;color:#9fb1ca;font-size:26px}.tabs{display:flex;background:#091322;padding:4px;border-radius:10px;margin:18px 0}.tabs button{flex:1;border:0;background:transparent;color:#a8b8ce;padding:10px;border-radius:8px}.tabs button.active{background:#1e477b;color:white}.modal .field{margin:12px 0}.modal .btn{width:100%;margin-top:10px}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#153c32;border:1px solid #2b8e6e;color:#d4ffef;padding:12px 18px;border-radius:10px;display:none;z-index:30}
+@media(max-width:850px){.wrap{padding:0 20px}.navlinks{display:none}.hero{padding:55px 0}.search{grid-template-columns:1fr}.searchpart{border-right:0;border-bottom:1px solid #e5eaf1}.search .btn{padding:14px}.vacancies{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}.side{display:flex;overflow:auto}.side button{white-space:nowrap;width:auto}.chatlayout{grid-template-columns:1fr}.chatlist{border-right:0;border-bottom:1px solid var(--line)}.chatlistinner{display:flex;overflow:auto}.chatcontact{min-width:150px}.stats{gap:22px}.feature{align-items:flex-start;flex-direction:column}}
+@media(max-width:560px){.vacancies{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.full{grid-column:auto}.hero h1{font-size:42px}.stats{gap:14px}.stats b{font-size:22px}.viewhead{align-items:flex-start;gap:12px;flex-direction:column}}
+
+/* ISH TOP v2 feature styles */
+.feature-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.iconbtn{border:1px solid var(--line);background:#0c1728;color:#bcd0ec;border-radius:9px;padding:8px 11px}
+.iconbtn.saved{color:#ffd36e;border-color:#80662c;background:#302818}
+.kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.kpi{background:#0b1728;border:1px solid var(--line);padding:15px;border-radius:12px}.kpi b{font-size:24px;display:block}.kpi span{font-size:12px;color:var(--muted)}
+.status{display:inline-block;border-radius:20px;padding:5px 9px;font-size:11px;background:#203957;color:#b7d6ff}
+.status.good{background:#12392f;color:#72e2b8}.status.warn{background:#3a301b;color:#f3d27b}.status.bad{background:#40242b;color:#ff9aa4}
+.dropzone{border:1px dashed #41618a;background:#0b1728;border-radius:12px;padding:20px;text-align:center;color:#a9bdd8}
+.mapframe{width:100%;height:360px;border:1px solid var(--line);border-radius:13px;background:#0b1728}
+.adminnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:15px}
+.adminnav button{border:1px solid var(--line);background:#13243b;color:#d7e6fa;padding:9px 12px;border-radius:8px}
+.rating{color:#ffd36e;letter-spacing:2px}
+.notif{padding:13px;border:1px solid var(--line);border-radius:10px;background:#101e32;margin:8px 0}
+.notif.unread{border-left:3px solid var(--blue)}
+@media(max-width:600px){.kpi-grid{grid-template-columns:1fr 1fr}.mapframe{height:270px}}
+
+
+.pricing-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.plan-card{background:linear-gradient(145deg,#111e32,#0c1728);border:1px solid #2b4262;border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:12px}
+.plan-card.featured{border-color:#3985ff;box-shadow:0 12px 36px #1264db26}
+.plan-price{font-size:30px;font-weight:850;letter-spacing:-1px}
+.plan-card ul{padding-left:19px;color:#b8c8de;line-height:1.9;flex:1}
+.plan-card .btn{width:100%}
+.payment-note{font-size:12px;color:#a9bdd8;line-height:1.6;background:#0b1728;border:1px solid var(--line);border-radius:10px;padding:13px}
+@media(max-width:1050px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pricing-grid{grid-template-columns:1fr}}
+
+
+
+/* ISH TOP visual refresh: motion + dual themes */
+:root{color-scheme:dark}
+html{scroll-behavior:smooth}
+body{overflow-x:hidden;transition:background-color .35s ease,color .35s ease}
+header{backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:background .35s,border-color .35s,box-shadow .35s}
+.logo{transition:transform .25s ease}.logo:hover{transform:translateY(-1px)}
+.btn,.iconbtn,.side button,.adminnav button{transition:transform .22s ease,box-shadow .22s ease,background .22s ease,border-color .22s ease,color .22s ease}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;transform:translateX(-130%);background:linear-gradient(105deg,transparent 25%,#ffffff35 48%,transparent 70%);transition:transform .55s ease;pointer-events:none}
+.btn:hover::after{transform:translateX(130%)}
+.btn:hover,.iconbtn:hover{transform:translateY(-2px)}
+.primary:hover{box-shadow:0 12px 30px #2878ff45}
+.vacancy,.plan-card,.kpi,.personrow,.approw,.notif{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background .28s ease}
+.vacancy:hover,.plan-card:hover{transform:translateY(-6px);border-color:#4c91f5;box-shadow:0 18px 38px #0003}
+.kpi:hover,.personrow:hover,.approw:hover,.notif:hover{transform:translateY(-2px);border-color:#4c91f577}
+main.view:not(.hidden){animation:viewEnter .42s cubic-bezier(.2,.75,.25,1) both}
+.hero{position:relative;isolation:isolate;overflow:hidden;background-size:180% 180%;animation:heroDrift 20s ease-in-out infinite}
+.hero::before{content:"";position:absolute;z-index:-1;width:430px;height:430px;right:-90px;top:-150px;border-radius:50%;background:radial-gradient(circle,#438fff38 0,transparent 68%);filter:blur(8px);animation:orbFloat 10s ease-in-out infinite}
+.hero::after{content:"";position:absolute;z-index:-1;width:300px;height:300px;left:38%;bottom:-210px;border-radius:50%;background:radial-gradient(circle,#2fdbd52b 0,transparent 70%);filter:blur(12px);animation:orbFloat 13s ease-in-out infinite reverse}
+.hero h1{animation:fadeUp .7s .06s both}.hero p{animation:fadeUp .7s .16s both}.hero .search{animation:fadeUp .7s .25s both}.hero .stats{animation:fadeUp .7s .34s both}
+.plan-card.featured{transform:translateY(-4px)}
+.plan-card.featured:hover{transform:translateY(-9px)}
+.pill,.status{transition:background .25s,color .25s,border-color .25s}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;border:1px solid #496184;background:#14243a;color:#e7f0ff;padding:9px 12px;border-radius:999px;font-size:12px;font-weight:750;letter-spacing:.2px;cursor:pointer;transition:all .25s ease}
+.theme-toggle:hover{transform:translateY(-2px);box-shadow:0 8px 22px #0003;border-color:#75a9ed}
+.theme-dot{width:8px;height:8px;border-radius:50%;background:#65a8ff;box-shadow:0 0 0 4px #65a8ff22}
+
+/* Premium black + champagne-gold theme */
+body[data-theme="premium"]{
+ --bg:#070707;--panel:#11100e;--panel2:#191713;--line:#3a3328;--blue:#c6a66b;--blue2:#f0d9a2;--text:#f5f0e6;--muted:#b2a895;--green:#b9d39a;--red:#ee9292;
+ background:radial-gradient(ellipse at 12% 2%,#6d54201b 0,transparent 34%),radial-gradient(ellipse at 88% 34%,#a7823710 0,transparent 30%),#070707;color:var(--text)
+}
+body[data-theme="premium"] header{background:#090909eF;border-color:#30291e;box-shadow:0 8px 35px #0008}
+body[data-theme="premium"] .logo span{color:#e5c47f}
+body[data-theme="premium"] .navlinks a{color:#d7cebc}
+body[data-theme="premium"] .navlinks a:hover{color:#f2d99d}
+body[data-theme="premium"] .theme-toggle{background:linear-gradient(135deg,#211c13,#100f0c);border-color:#806a40;color:#f3dfb0}
+body[data-theme="premium"] .theme-dot{background:#e4c17d;box-shadow:0 0 0 4px #e4c17d22}
+body[data-theme="premium"] .hero{background:radial-gradient(ellipse at 77% 16%,#8a6b302c 0,transparent 48%),linear-gradient(112deg,#080808,#11100e 60%,#1a160f);}
+body[data-theme="premium"] .hero::before{background:radial-gradient(circle,#d5ad6330 0,transparent 68%)}
+body[data-theme="premium"] .hero::after{background:radial-gradient(circle,#a8874a20 0,transparent 70%)}
+body[data-theme="premium"] .hero h1 span{background:linear-gradient(100deg,#f6e6bd,#c6a66b 55%,#fff0c7);-webkit-background-clip:text;background-clip:text;color:transparent}
+body[data-theme="premium"] .hero p{color:#c4bba9}
+body[data-theme="premium"] .btn{background:#1a1814;border-color:#51442d;color:#eee4d1}
+body[data-theme="premium"] .btn:hover{border-color:#c5a66d;box-shadow:0 10px 28px #a77d3029}
+body[data-theme="premium"] .btn.primary{background:linear-gradient(115deg,#b28c4e,#e2c27f 52%,#b28c4e);background-size:200% 100%;border-color:#d2b477;color:#17120a;box-shadow:0 9px 26px #b18b4b32}
+body[data-theme="premium"] .btn.primary:hover{background-position:100% 0;box-shadow:0 13px 32px #c19b593f}
+body[data-theme="premium"] .btn.ghost{background:transparent;border-color:#51442d;color:#e8dcc5}
+body[data-theme="premium"] .primary:hover{box-shadow:0 12px 30px #b18b4b45}
+body[data-theme="premium"] .vacancy,body[data-theme="premium"] .panel,body[data-theme="premium"] .plan-card{background:linear-gradient(145deg,#171511,#0d0d0c 78%);border-color:#393126;box-shadow:0 12px 30px #0003}
+body[data-theme="premium"] .vacancy:hover,body[data-theme="premium"] .plan-card:hover{border-color:#b89a60;box-shadow:0 20px 42px #0008,0 0 0 1px #b89a6014}
+body[data-theme="premium"] .plan-card.featured{border-color:#c5a66c;box-shadow:0 15px 38px #b28b4b1c}
+body[data-theme="premium"] .feature{background:linear-gradient(110deg,#1c1810,#100f0d);border-color:#77603a;box-shadow:inset 0 1px #ffffff08,0 18px 40px #0004}
+body[data-theme="premium"] .feature h2,body[data-theme="premium"] .secthead h2,body[data-theme="premium"] .viewhead h1{color:#f1e8d7}
+body[data-theme="premium"] .company{color:#dfbf7d}
+body[data-theme="premium"] .salary{color:#c8dca6}
+body[data-theme="premium"] .pill{background:#302719;color:#e7ca8e;border:1px solid #59472a}
+body[data-theme="premium"] .status{background:#30291c;color:#e9d19c;border:1px solid #56452a}
+body[data-theme="premium"] .status.good{background:#20291d;color:#c3dda3;border-color:#405536}
+body[data-theme="premium"] .status.warn{background:#342a18;color:#f0d18b;border-color:#6b5127}
+body[data-theme="premium"] .status.bad{background:#351d1f;color:#f3a8a8;border-color:#683537}
+body[data-theme="premium"] .field label{color:#c9bfad}
+body[data-theme="premium"] .field input,body[data-theme="premium"] .field select,body[data-theme="premium"] .field textarea,body[data-theme="premium"] .fullinput,body[data-theme="premium"] .sendrow input{background:#0b0b0a;color:#f4eee2;border-color:#494031}
+body[data-theme="premium"] .field input:focus,body[data-theme="premium"] .field textarea:focus,body[data-theme="premium"] .field select:focus{border-color:#c5a66c;box-shadow:0 0 0 3px #c5a66c20}
+body[data-theme="premium"] .side button{color:#d1c6b2}
+body[data-theme="premium"] .side button.active,body[data-theme="premium"] .side button:hover{background:#302719;color:#f6e2b7}
+body[data-theme="premium"] .avatar{background:linear-gradient(140deg,#b18a4c,#4d3a1e);color:#fff3d8}
+body[data-theme="premium"] .progress{background:#373025}
+body[data-theme="premium"] .progress span{background:linear-gradient(90deg,#a98242,#f0d796)}
+body[data-theme="premium"] .personrow,body[data-theme="premium"] .approw,body[data-theme="premium"] .notif{background:#14130f;border-color:#393126}
+body[data-theme="premium"] .chatlayout{background:#100f0d;border-color:#3a3328}
+body[data-theme="premium"] .chatlist{border-color:#3a3328}
+body[data-theme="premium"] .chatcontact{border-color:#2e2920}
+body[data-theme="premium"] .chatcontact.active,body[data-theme="premium"] .chatcontact:hover{background:#292216}
+body[data-theme="premium"] .bubble{background:#29241a;color:#f0e7d6}
+body[data-theme="premium"] .bubble.mine{background:linear-gradient(120deg,#8c6b35,#b58d4d);color:#fff8e9}
+body[data-theme="premium"] .iconbtn{background:#17150f;color:#dfc58f;border-color:#51432c}
+body[data-theme="premium"] .iconbtn.saved{background:#382d18;color:#f0ce84;border-color:#91703b}
+body[data-theme="premium"] .adminnav button{background:#1b1811;color:#e7dcc5;border-color:#55472e}
+body[data-theme="premium"] .adminnav button:hover{background:#352a19;border-color:#b18b4c}
+body[data-theme="premium"] .dropzone{background:#100f0c;border-color:#80643a;color:#d7c7a5}
+body[data-theme="premium"] .mapframe{background:#111;border-color:#51432c}
+body[data-theme="premium"] .notice{background:#2b2315;border-color:#65502a;color:#f0d89e}
+body[data-theme="premium"] .empty{border-color:#514735;color:#b9ae9b}
+body[data-theme="premium"] .modal{background:linear-gradient(145deg,#19160f,#0c0c0b);border-color:#6d5733}
+body[data-theme="premium"] .tabs{background:#0b0b0a}
+body[data-theme="premium"] .tabs button{color:#c5b9a3}
+body[data-theme="premium"] .tabs button.active{background:#46351b;color:#f3d99e}
+body[data-theme="premium"] .toast{background:#1c291b;border-color:#536b3f;color:#e3f3d1}
+body[data-theme="premium"] footer{border-color:#332c21;color:#998f7d}
+body[data-theme="premium"] .payment-note{background:#11100d;border-color:#4b402c;color:#c8bda8}
+body[data-theme="premium"] .search{background:#171510;border:1px solid #62502f;box-shadow:0 22px 60px #0008}
+body[data-theme="premium"] .search input,body[data-theme="premium"] .search select{background:transparent;color:#eee5d5}
+body[data-theme="premium"] .search input::placeholder{color:#9f9686}
+body[data-theme="premium"] .searchpart{border-color:#51442f}
+body[data-theme="premium"] .stats span{color:#b9ad97}
+body[data-theme="premium"] .muted{color:#b2a895}
+body[data-theme="premium"] .kpi{background:#15130f;border-color:#423827}
+body[data-theme="premium"] .kpi b{color:#e9d29f}
+body[data-theme="premium"] .rating{color:#e4c17d}
+body[data-theme="premium"] .notif.unread{border-left-color:#c5a66c}
+
+@keyframes viewEnter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes heroDrift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes orbFloat{0%,100%{transform:translate3d(0,0,0) scale(1)}50%{transform:translate3d(-24px,20px,0) scale(1.08)}}
+@media(max-width:900px){.brand-tools{gap:9px}.navright{gap:7px}.theme-toggle{padding:8px 10px;font-size:11px}.navright .btn{padding:9px 10px;font-size:12px}}
+@media(max-width:680px){header{height:auto;min-height:68px}.nav{gap:10px;padding-top:9px;padding-bottom:9px}.logo{font-size:24px}.navright{gap:6px;flex-wrap:wrap;justify-content:flex-end}.navright .btn{padding:8px 9px;font-size:11px}.theme-toggle{font-size:11px;width:auto;height:36px;justify-content:center;padding:8px 10px}.theme-toggle .theme-dot{width:9px;height:9px}.nav{flex-wrap:wrap}.brand-tools{gap:8px}.hero::before{width:300px;height:300px}.plan-card.featured{transform:none}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+</style></head><body>
+<header><div class="wrap nav"><div class="brand-tools"><a class="logo" href="#" onclick="go('home');return false">ISH <span>TOP.</span></a><button class="theme-toggle" id="themeToggle" type="button" onclick="toggleTheme()" aria-label="Qora premium temaga o‘tish" title="Ko‘k klassik va qora premium temani almashtirish"><span class="theme-dot"></span><span id="themeToggleText">Qora premium</span></button></div><nav class="navlinks"><a href="#" onclick="showPricing();return false">Tariflar</a><a href="#" onclick="go('home');return false">Bosh sahifa</a><a href="#" onclick="go('jobs');return false">Vakansiyalar</a><a href="#" onclick="postJob();return false">Ish joylash</a><a href="#" onclick="go('dashboard');return false">Kabinet</a></nav><div class="navright" id="navright"><button class="btn small ghost" onclick="openAdmin()">Admin demo</button><button class="btn ghost" onclick="openAuth('login')">Kirish</button><button class="btn primary" onclick="openAuth('register')">Ro'yxatdan o'tish</button></div></div></header>
+<main id="homeView"><section class="hero"><div class="wrap"><h1>O'zingizga mos <span>ishni<br>toping!</span></h1><p>O'zbekiston bo'ylab yuzlab ish imkoniyatlari bir joyda.</p><div class="search"><div class="searchpart"><input id="homeQ" placeholder="Kasb yoki kompaniya..."></div><div class="searchpart"><select id="homeCity"><option value="">Shahar...</option><option>Toshkent</option><option>Samarqand</option><option>Buxoro</option><option>Andijon</option><option>Jizzax</option><option>Farg'ona</option><option>Namangan</option></select></div><button class="btn primary" onclick="searchHome()">🔎 Ish qidirish</button></div><div class="stats"><div><b id="vacCount">144+</b><span>Vakansiyalar</span></div><div><b>24/7</b><span>Qidiruv imkoniyati</span></div><div><b>7</b><span>Shaharlar</span></div></div></div></section><section class="section wrap"><div class="secthead"><div><h2>🔥 Yangi vakansiyalar</h2><p>So'nggi ish imkoniyatlari bilan tanishing</p></div><button class="btn primary" onclick="go('jobs')">Barchasini ko'rish →</button></div><div class="vacancies" id="homeJobs"></div></section><section class="wrap"><div class="feature"><div><h2>O'z iste'dodingizni namoyish eting</h2><p>Profil yarating, ko'nikmalaringiz va maosh talabingizni kiriting.</p></div><button class="btn primary" onclick="openAuth('register')">Profil yaratish</button></div></section></main>
+<main class="wrap view hidden" id="jobsView"><div class="viewhead"><div><h1>Vakansiyalar</h1><p class="muted">Sizga mos ish o'rnini toping</p></div><button class="btn primary" onclick="postJob()">+ Ish joylash</button></div><div class="panel" style="margin-bottom:17px"><div class="formgrid"><div class="field"><label>Kasb yoki kalit so'z</label><input id="jobQ" placeholder="Masalan: dizayner" oninput="renderJobs()"></div><div class="field"><label>Shahar</label><select id="jobCity" onchange="renderJobs()"><option value="">Barcha shaharlar</option><option>Toshkent</option><option>Samarqand</option><option>Buxoro</option><option>Andijon</option><option>Jizzax</option><option>Farg'ona</option><option>Namangan</option></select></div></div></div><div class="vacancies" id="allJobs"></div></main>
+<main class="wrap view hidden" id="dashboardView"><div class="viewhead"><div><h1 id="dashTitle">Shaxsiy kabinet</h1><p class="muted" id="dashSubtitle">Profil va faoliyatingiz</p></div><button class="btn ghost" onclick="logout()">Chiqish</button></div><div class="grid2"><aside class="panel side"><div class="profiletop"><div class="avatar" id="dashAvatar">U</div><div><b id="dashName">Foydalanuvchi</b><div class="muted" id="dashRole">Ish izlovchi</div></div></div><button class="active" data-tab="profile" onclick="dashTab('profile')">👤 Mening profilim</button><button data-tab="applications" onclick="dashTab('applications')">📨 Arizalarim</button><button data-tab="chats" onclick="dashTab('chats')">💬 Xabarlar</button><button data-tab="myjobs" onclick="dashTab('myjobs')">📋 Joylagan ishlarim</button></aside><section class="content" id="dashContent"></section></div></main>
+<main class="wrap view hidden" id="publicProfileView"><div class="viewhead"><div><h1>Mutaxassis profili</h1><p class="muted">Ish izlovchi haqida ma'lumot</p></div><button class="btn" onclick="go('jobs')">← Orqaga</button></div><div class="panel" id="publicProfile"></div></main>
+
+<main class="wrap view hidden" id="adminView">
+ <div class="viewhead"><div><h1>Admin panel</h1><p class="muted">ISH TOP platformasini boshqarish · demo rejim</p></div><button class="btn" onclick="go('home')">← Bosh sahifa</button></div>
+ <div class="kpi-grid" id="adminKpis"></div>
+ <div class="adminnav">
+  <button onclick="adminTab('users')">Foydalanuvchilar</button><button onclick="adminTab('jobs')">Vakansiyalar</button><button onclick="adminTab('reports')">Tekshiruvlar</button>
+ </div>
+ <section class="panel" id="adminContent"></section>
+</main>
+
+
+<main class="wrap view hidden" id="pricingView">
+ <div class="viewhead"><div><h1>ISH TOP tariflari</h1><p class="muted">Ish izlovchilar uchun bepul. Ish beruvchilar uchun mos tarifni tanlang.</p></div><button class="btn" onclick="go('home')">← Bosh sahifa</button></div>
+ <div class="notice">Narxlar demo tariflaridir. Click/Payme hali ulanmagan. Xarid tugmalari faqat sinov tariqasida tarifni akkauntingizga faollashtiradi, pul yechilmaydi.</div>
+ <div class="pricing-grid">
+  <article class="plan-card"><span class="pill">Boshlash uchun</span><h2>FREE</h2><div class="plan-price">0 so‘m</div><small class="muted">Bepul</small><ul><li>Oyiga 2 ta vakansiya</li><li>Arizalarni ko‘rish</li><li>Oddiy kompaniya profili</li><li>Asosiy vakansiya qidiruvi</li></ul><button class="btn" onclick="choosePlan('free')">Bepul tarif</button></article>
+  <article class="plan-card"><span class="pill">Kichik biznes uchun</span><h2>START</h2><div class="plan-price">49 000</div><small class="muted">so‘m / oy</small><ul><li>5 tagacha faol vakansiya</li><li>Arizalarni boshqarish</li><li>Nomzodlar bilan chat</li><li>Kompaniya profili</li></ul><button class="btn primary" onclick="choosePlan('start')">START tanlash</button></article>
+  <article class="plan-card featured"><span class="pill">Ommabop</span><h2>BUSINESS</h2><div class="plan-price">99 000</div><small class="muted">so‘m / oy</small><ul><li>15 tagacha faol vakansiya</li><li>Nomzodlarni saralash</li><li>Chat va arizalarni boshqarish</li><li>Kompaniya sahifasi</li><li>1 ta vakansiyani 3 kun targ‘ib qilish</li></ul><button class="btn primary" onclick="choosePlan('business')">BUSINESS tanlash</button></article>
+  <article class="plan-card"><span class="pill">Faol yollash uchun</span><h2>PRO</h2><div class="plan-price">199 000</div><small class="muted">so‘m / oy</small><ul><li>40 tagacha faol vakansiya</li><li>Nomzodlarni saralash</li><li>Kengaytirilgan ariza boshqaruvi</li><li>2 ta vakansiyani targ‘ib qilish</li><li>Ustuvor qo‘llab-quvvatlash</li></ul><button class="btn primary" onclick="choosePlan('pro')">PRO tanlash</button></article>
+ </div>
+ <div class="panel" style="margin-top:18px"><h2>Qo‘shimcha xizmatlar</h2><div class="formgrid"><div><b>Vakansiyani TOP ga chiqarish</b><p class="muted">15 000 so‘m / 3 kun yoki 29 000 so‘m / 7 kun</p></div><div><b>Professional CV tayyorlash</b><p class="muted">25 000 so‘m / CV</p></div><div><b>Telegram kanalida reklama</b><p class="muted">20 000 so‘mdan · reklama joyiga qarab</p></div><div><b>Nomzod qidirish xizmati</b><p class="muted">Narxi kelishiladi · nomzodlarni saralab berish</p></div></div></div>
+ <div class="panel" style="margin-top:18px"><h2>To‘lovlar tarixi</h2><div id="billingHistory" class="empty">Hozircha to‘lovlar yo‘q.</div></div>
+ <p class="payment-note" style="margin-top:14px">Haqiqiy Click/Payme to‘lovi emas: demo xaridlar pul yechmaydi. Real to‘lov uchun merchant akkaunti, backenddagi invoice yaratish, provayder callback/webhook tekshiruvi va serverda obuna faollashtirish talab qilinadi.</p>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© 2026 ISH TOP Demo platforma.</span><span>Demo ma'lumotlar ushbu brauzerda saqlanadi.</span></div></footer>
+<div class="modalback" id="authBack" onclick="if(event.target===this)closeAuth()"><div class="modal"><div class="modalhead"><h2 id="authTitle">Hisob yaratish</h2><button class="close" onclick="closeAuth()">×</button></div><div class="tabs"><button id="loginTab" onclick="authMode='login';renderAuth()">Kirish</button><button id="registerTab" onclick="authMode='register';renderAuth()">Ro'yxatdan o'tish</button></div><form id="authForm" onsubmit="submitAuth(event)"><div id="authFields"></div><button class="btn primary" id="authSubmit">Davom etish</button></form><p class="muted" style="font-size:11px;line-height:1.5">Demo rejim: akkauntlar va ma'lumotlar faqat shu brauzerning localStorage xotirasida saqlanadi. Haqiqiy xizmat uchun server va xavfsiz autentifikatsiya kerak.</p></div></div><div class="toast" id="toast"></div>
+<script>
+const seedJobs=[
+{ id:1,title:'Frontend dasturchi',company:'Tech Solutions',city:'Toshkent',salary:'10-15 mln',type:"To'liq stavka",desc:'HTML, CSS va JavaScript bilimlari kerak.'},
+{ id:2,title:'Grafik dizayner',company:'Digital Group',city:'Samarqand',salary:'6-10 mln',type:'Masofaviy',desc:'Figma va Adobe dasturlarida ishlash.'},
+{ id:3,title:'SMM menejer',company:'Smart Business',city:'Buxoro',salary:'5-8 mln',type:'Yarim stavka',desc:'Ijtimoiy tarmoqlarni yuritish va kontent reja.'},
+{ id:4,title:'Python dasturchi',company:'Future Company',city:'Andijon',salary:'12-18 mln',type:'Masofaviy',desc:'Python, API va ma’lumotlar bazasi tajribasi.'},
+{ id:5,title:'Buxgalter',company:'Creative Studio',city:"Farg'ona",salary:'7-10 mln',type:"To'liq stavka",desc:'1C va Excel bilan ishlash.'},
+{ id:6,title:'O‘qituvchi',company:'Global Service',city:'Namangan',salary:'4-7 mln',type:'Yarim stavka',desc:'O‘quvchilar bilan ishlash tajribasi.'}
+];
+let jobs=JSON.parse(localStorage.getItem('ishtop_jobs')||'null')||seedJobs;
+let users=JSON.parse(localStorage.getItem('ishtop_users')||'[]');
+let apps=JSON.parse(localStorage.getItem('ishtop_apps')||'[]');
+let chats=JSON.parse(localStorage.getItem('ishtop_chats')||'{}');
+let current=JSON.parse(localStorage.getItem('ishtop_current')||'null');
+let authMode='register',activeChat=null,activeDash='profile';
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem('ishtop_jobs',JSON.stringify(jobs));localStorage.setItem('ishtop_users',JSON.stringify(users));localStorage.setItem('ishtop_apps',JSON.stringify(apps));localStorage.setItem('ishtop_chats',JSON.stringify(chats));localStorage.setItem('ishtop_current',JSON.stringify(current));}
+function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function toast(t){$('toast').textContent=t;$('toast').style.display='block';clearTimeout(window.tt);window.tt=setTimeout(()=>$('toast').style.display='none',3000)}
+function go(page){['homeView','jobsView','dashboardView','publicProfileView','adminView','pricingView'].forEach(x=>$(x).classList.add('hidden'));({home:$('homeView'),jobs:$('jobsView'),dashboard:$('dashboardView'),public:$('publicProfileView'),admin:$('adminView'),pricing:$('pricingView')})[page].classList.remove('hidden');if(page==='jobs')renderJobs();if(page==='dashboard'){if(!current){openAuth('login');return}renderDashboard()}window.scrollTo(0,0)}
+function renderCard(j){return `<article class="vacancy"><h3>${esc(j.title)}</h3><div class="company">▦ ${esc(j.company)}</div><div class="line">📍 ${esc(j.city)}</div><div class="salary">💰 ${esc(j.salary)} so'm</div><span class="pill">${esc(j.type)}</span><p>${esc(j.desc)}</p><button class="btn primary" onclick="applyJob(${j.id})">Ariza yuborish</button></article>`}
+function renderHome(){ $('homeJobs').innerHTML=jobs.slice(0,6).map(renderCard).join('');$('vacCount').textContent=(jobs.length+138)+'+'}
+function searchHome(){ $('jobQ').value=$('homeQ').value;$('jobCity').value=$('homeCity').value;go('jobs');renderJobs()}
+function renderJobs(){let q=($('jobQ')?.value||'').toLowerCase(),c=$('jobCity')?.value||'';let arr=jobs.filter(j=>(!q||(j.title+' '+j.company+' '+j.desc).toLowerCase().includes(q))&&(!c||j.city===c));$('allJobs').innerHTML=arr.length?arr.map(renderCard).join(''):'<div class="empty">Mos vakansiya topilmadi.</div>'}
+function openAuth(mode){authMode=mode;$('authBack').classList.add('show');renderAuth()}
+function closeAuth(){$('authBack').classList.remove('show')}
+function renderAuth(){
+  $('authTitle').textContent=authMode==='register'?'Ro‘yxatdan o‘tish':'Hisobga kirish';
+  $('loginTab').classList.toggle('active',authMode==='login');
+  $('registerTab').classList.toggle('active',authMode==='register');
+  $('authSubmit').textContent=authMode==='login'?'Kirish':'Hisob yaratish';
+  $('authFields').innerHTML=(authMode==='register'
+    ? `<div class="field"><label>To‘liq ism</label><input name="name" autocomplete="name" placeholder="Ism Familiya" minlength="2" required></div>
+       <div class="field"><label>Men kimman?</label><select name="role" required><option value="worker">Ish qidiryapman</option><option value="client">Xodim qidiryapman (ish beruvchi)</option></select></div>`
+    : '') +
+    `<div class="field"><label>Email</label><input name="email" type="email" autocomplete="email" placeholder="email@example.com" required></div>
+     <div class="field"><label>Parol</label><input name="password" type="password" autocomplete="${authMode==='login'?'current-password':'new-password'}" minlength="6" placeholder="Kamida 6 belgi" required></div>` +
+    (authMode==='register' ? `<div class="field"><label>Parolni qayta kiriting</label><input name="passwordConfirm" type="password" autocomplete="new-password" minlength="6" placeholder="Parolni takrorlang" required></div>` : '');
+}
+function submitAuth(e){
+  e.preventDefault();
+  const f=new FormData(e.target);
+  const email=String(f.get('email')||'').trim().toLowerCase();
+  const password=String(f.get('password')||'');
+  if(authMode==='register'){
+    const name=String(f.get('name')||'').trim();
+    if(name.length<2){toast('Ism va familiyangizni kiriting.');return;}
+    if(password!==f.get('passwordConfirm')){toast('Parollar bir-biriga mos kelmayapti.');return;}
+    if(users.some(u=>String(u.email).toLowerCase()===email)){toast('Bu email oldin ro‘yxatdan o‘tgan. Kirish bo‘limidan foydalaning.');return;}
+    current={id:Date.now(),name,role:f.get('role'),email,password,city:'',profession:'',skills:'',salary:'',experience:'',about:'',phone:'',company:''};
+    users.push(current);
+    try{save();}catch(err){users=users.filter(u=>u.id!==current.id);current=null;toast('Brauzerda ma’lumot saqlanmadi. Maxfiy rejimni o‘chirib qayta urinib ko‘ring.');return;}
+    toast('Hisob yaratildi! Endi profilingizni to‘ldiring.');
+  }else{
+    current=users.find(u=>String(u.email).toLowerCase()===email&&u.password===password);
+    if(!current){toast('Email yoki parol noto‘g‘ri.');return;}
+    save();
+    toast('Xush kelibsiz!');
+  }
+  closeAuth();updateNav();go('dashboard');
+}
+function updateNav(){ $('navright').innerHTML=current?`<button class="btn ghost" onclick="go('dashboard')">${esc(current.name.split(' ')[0])} · Kabinet</button><button class="btn primary" onclick="logout()">Chiqish</button>`:`<button class="btn ghost" onclick="openAuth('login')">Kirish</button><button class="btn primary" onclick="openAuth('register')">Ro'yxatdan o'tish</button>`}
+function logout(){current=null;save();updateNav();go('home');toast('Hisobdan chiqdingiz.')}
+function applyJob(id){if(!current){openAuth('register');toast('Ariza yuborish uchun avval ro‘yxatdan o‘ting.');return}if(current.role!=='worker'){toast('Ariza yuborish uchun ish izlovchi akkaunti kerak.');return}if(!current.profession||!current.skills){toast('Avval profilingizni to‘ldiring.');go('dashboard');dashTab('profile');return}if(apps.some(a=>a.jobId===id&&a.userId===current.id)){toast('Bu vakansiyaga ariza yuborgansiz.');return}apps.push({id:Date.now(),jobId:id,userId:current.id,status:'Yangi',date:new Date().toLocaleDateString('uz-UZ')});save();toast('Arizangiz ish beruvchiga yuborildi!');}
+function postJob(){if(!current){openAuth('register');toast('Vakansiya joylash uchun ish beruvchi sifatida ro‘yxatdan o‘ting.');return}if(current.role!=='client'){toast('Vakansiya joylash uchun ish beruvchi akkaunti kerak.');return}go('dashboard');dashTab('myjobs')}
+function renderDashboard(){ $('dashName').textContent=current.name;$('dashAvatar').textContent=current.name.split(' ').map(x=>x[0]).join('').slice(0,2).toUpperCase();$('dashRole').textContent=current.role==='worker'?'Ish izlovchi':'Ish beruvchi';$('dashTitle').textContent='Shaxsiy kabinet';$('dashSubtitle').textContent=current.role==='worker'?'Profilingizni to‘ldiring va ish beruvchilar bilan bog‘laning':'Vakansiyalarni boshqaring va nomzodlar bilan suhbatlashing';['applications','myjobs'].forEach(t=>{let b=document.querySelector(`[data-tab="${t}"]`);b.style.display=(t==='applications'&&current.role==='worker'||t==='myjobs'&&current.role==='client')?'block':'none'});dashTab(activeDash)}
+function dashTab(tab){activeDash=tab;document.querySelectorAll('.side button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));if(tab==='profile')profileForm();if(tab==='applications')renderApplications();if(tab==='chats')renderChats();if(tab==='myjobs')renderMyJobs()}
+function profileForm(){let worker=current.role==='worker';$('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">${worker?'Mutaxassis profilingiz':'Kompaniya profilingiz'}</h2><p class="muted">Ma’lumotlaringizni to‘liq kiriting. Ish beruvchilar sizni shu profil orqali topadi.</p><div class="progress"><span style="width:${profilePercent()}%"></span></div><small class="muted">Profil to‘ldirilgan: ${profilePercent()}%</small><form onsubmit="saveProfile(event)" style="margin-top:20px"><div class="formgrid"><div class="field"><label>${worker?'Kasbingiz':'Kompaniya nomi'}</label><input name="profession" value="${esc(worker?current.profession:current.company||'')}" placeholder="${worker?'Masalan: Frontend dasturchi':'Kompaniya nomi'}" required></div><div class="field"><label>Shahar / Manzil</label><select name="city" required><option value="">Shaharni tanlang</option>${['Toshkent','Samarqand','Buxoro','Andijon','Jizzax','Farg‘ona','Namangan'].map(x=>`<option ${current.city===x?'selected':''}>${x}</option>`).join('')}</select></div>${worker?`<div class="field"><label>Qancha oylik xohlaysiz? (so‘m)</label><input name="salary" value="${esc(current.salary)}" placeholder="Masalan: 8 000 000 - 12 000 000" required></div><div class="field"><label>Ish tajribangiz</label><select name="experience"><option value="">Tanlang</option>${['Tajribasiz','1 yil','2 yil','3-5 yil','5+ yil'].map(x=>`<option ${current.experience===x?'selected':''}>${x}</option>`).join('')}</select></div><div class="field full"><label>Qanday ishlarni qila olasiz? Ko‘nikmalar</label><textarea name="skills" placeholder="Masalan: HTML, CSS, JavaScript, React, Figma..." required>${esc(current.skills)}</textarea></div>`:`<div class="field"><label>Aloqa telefoni</label><input name="phone" value="${esc(current.phone)}" placeholder="+998 90 123 45 67"></div><div class="field"><label>Veb-sayt (ixtiyoriy)</label><input name="website" value="${esc(current.website)}" placeholder="https://"></div>`}<div class="field full"><label>${worker?'O‘zingiz haqingizda':'Kompaniya haqida'}</label><textarea name="about" placeholder="Tajriba, maqsad va qo‘shimcha ma’lumotlar...">${esc(current.about)}</textarea></div>${worker?`<div class="field"><label>Telefon</label><input name="phone" value="${esc(current.phone)}" placeholder="+998 90 123 45 67"></div>`:''}</div><button class="btn primary" style="margin-top:17px">Profilni saqlash</button></form></div>`}
+function profilePercent(){let keys=current.role==='worker'?['profession','city','salary','skills','about']:['company','city','phone','about'];return Math.round(keys.filter(k=>current[k]).length/keys.length*100)}
+function saveProfile(e){e.preventDefault();let f=new FormData(e.target);if(current.role==='worker'){['profession','city','salary','experience','skills','about','phone'].forEach(k=>current[k]=f.get(k)||'')}else{current.company=f.get('profession');['city','phone','about','website'].forEach(k=>current[k]=f.get(k)||'')}users=users.map(u=>u.id===current.id?current:u);save();renderDashboard();toast('Profil saqlandi!')}
+function renderApplications(){let mine=apps.filter(a=>a.userId===current.id);$('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">Yuborgan arizalarim</h2>${mine.length?'<div class="list">'+mine.map(a=>{let j=jobs.find(x=>x.id===a.jobId)||{};return `<div class="approw"><div class="grow"><h3>${esc(j.title||'Vakansiya o‘chirilgan')}</h3><p>${esc(j.company||'')} · ${esc(a.date)}</p></div><span class="pill">${esc(a.status)}</span><button class="btn small" onclick="startChat('employer',${a.id})">Chat</button></div>`}).join('')+'</div>':'<div class="empty">Hali ariza yubormagansiz. Vakansiyalar bo‘limidan ish tanlang.</div>'}</div>`}
+function renderMyJobs(){let mine=jobs.filter(j=>j.ownerId===current.id);$('dashContent').innerHTML=`<div class="panel"><div class="secthead"><h2>Mening vakansiyalarim</h2><button class="btn primary" onclick="showJobForm()">+ Vakansiya qo‘shish</button></div><div id="jobForm"></div>${mine.length?'<div class="list">'+mine.map(j=>`<div class="approw"><div class="grow"><h3>${esc(j.title)}</h3><p>${esc(j.city)} · ${esc(j.salary)} so‘m</p></div><button class="btn small" onclick="showCandidates(${j.id})">Nomzodlar (${apps.filter(a=>a.jobId===j.id).length})</button></div>`).join('')+'</div>':'<div class="empty">Hali vakansiya joylamagansiz.</div>'}</div>`}
+function showJobForm(){$('jobForm').innerHTML=`<form onsubmit="createJob(event)" class="panel" style="margin-bottom:15px"><div class="formgrid"><div class="field"><label>Lavozim</label><input name="title" required placeholder="Masalan: Sotuv menejeri"></div><div class="field"><label>Shahar</label><input name="city" required placeholder="Toshkent"></div><div class="field"><label>Oylik (so‘m)</label><input name="salary" required placeholder="5-8 mln"></div><div class="field"><label>Ish turi</label><select name="type"><option>To‘liq stavka</option><option>Yarim stavka</option><option>Masofaviy</option></select></div><div class="field full"><label>Talab va vazifalar</label><textarea name="desc" required></textarea></div></div><button class="btn primary">Vakansiyani joylash</button></form>`}
+function createJob(e){e.preventDefault();let f=new FormData(e.target);jobs.unshift({id:Date.now(),title:f.get('title'),company:current.company||current.name,city:f.get('city'),salary:f.get('salary'),type:f.get('type'),desc:f.get('desc'),ownerId:current.id});save();renderMyJobs();renderHome();toast('Vakansiya joylandi!')}
+function showCandidates(id){let list=apps.filter(a=>a.jobId===id);if(!list.length){toast('Hozircha arizalar yo‘q.');return}let html=list.map(a=>{let u=users.find(x=>x.id===a.userId);return u?`<div class="approw"><div class="grow"><h3>${esc(u.name)} · ${esc(u.profession)}</h3><p>${esc(u.city)} · ${esc(u.salary)} so‘m · ${esc(u.skills)}</p></div><button class="btn small" onclick="startChat('worker',${u.id})">Chat</button></div>`:''}).join('');$('dashContent').innerHTML=`<div class="panel"><h2>Nomzodlar</h2><div class="list">${html}</div></div>`}
+function startChat(kind,id){let other=kind==='worker'?users.find(u=>u.id===id):users.find(u=>u.id===apps.find(a=>a.id===id)?.userId);if(!other){toast('Suhbatdosh topilmadi.');return}let key=[current.id,other.id].sort().join('_');if(!chats[key])chats[key]=[];activeChat=key;save();dashTab('chats')}
+function renderChats(){let keys=Object.keys(chats).filter(k=>k.split('_').map(Number).includes(current.id));let selected=activeChat&&keys.includes(activeChat)?activeChat:keys[0];activeChat=selected||null;let contacts=keys.map(k=>{let id=Number(k.split('_').find(x=>Number(x)!==current.id));return {key:k,user:users.find(u=>u.id===id)}}).filter(x=>x.user);$('dashContent').innerHTML=`<div class="chatlayout"><aside class="chatlist"><h3>💬 Suhbatlar</h3><div class="chatlistinner">${contacts.length?contacts.map(c=>`<div class="chatcontact ${c.key===activeChat?'active':''}" onclick="activeChat='${c.key}';renderChats()"><b>${esc(c.user.name)}</b><small>${esc(c.user.role==='client'?'Ish beruvchi':c.user.profession||'Ish izlovchi')}</small></div>`).join(''):'<div class="empty" style="margin:12px">Hali suhbat yo‘q. Vakansiyaga ariza yuboring yoki nomzod bilan chat boshlang.</div>'}</div></aside><section class="chatwindow"><div class="chatbar">${activeChat?esc(contacts.find(c=>c.key===activeChat)?.user.name||'Suhbat'):'Suhbat tanlanmagan'}</div><div class="messages" id="messages">${activeChat?(chats[activeChat]||[]).map(m=>`<div class="bubble ${m.from===current.id?'mine':''}">${esc(m.text)}<small>${esc(m.time)}</small></div>`).join(''):'<div class="empty">Suhbatni boshlash uchun kontakt tanlang.</div>'}</div>${activeChat?`<form class="sendrow" onsubmit="sendMessage(event)"><input id="messageInput" placeholder="Xabar yozing..." required autocomplete="off"><button class="btn primary">Yuborish</button></form>`:''}</section></div>`;let m=$('messages');if(m)m.scrollTop=m.scrollHeight}
+function sendMessage(e){e.preventDefault();let inp=$('messageInput'),text=inp.value.trim();if(!text||!activeChat)return;chats[activeChat].push({from:current.id,text,time:new Date().toLocaleTimeString('uz-UZ',{hour:'2-digit',minute:'2-digit'})});save();renderChats()}
+function openPublicProfile(id){let u=users.find(x=>x.id===id);if(!u)return;$('publicProfile').innerHTML=`<div class="profiletop"><div class="avatar">${esc(u.name.split(' ').map(x=>x[0]).join('').slice(0,2))}</div><div><h2>${esc(u.name)}</h2><div class="muted">${esc(u.profession)} · ${esc(u.city)}</div></div></div><div class="formgrid"><div><b>Istalgan oylik</b><p class="salary">${esc(u.salary)} so‘m</p></div><div><b>Tajriba</b><p class="muted">${esc(u.experience||'Ko‘rsatilmagan')}</p></div><div class="full"><b>Ko‘nikmalar</b><p>${esc(u.skills)}</p></div><div class="full"><b>O‘zi haqida</b><p>${esc(u.about)}</p></div></div><button class="btn primary" onclick="startChat('worker',${u.id});go('dashboard')">Xabar yozish</button>`;go('public')}
+renderHome();updateNav();
+</script>
+<script>
+// ---------- ISH TOP v2: persisted demo features ----------
+let favorites=JSON.parse(localStorage.getItem('ishtop_favorites')||'[]');
+let notifications=JSON.parse(localStorage.getItem('ishtop_notifications')||'[]');
+let ratings=JSON.parse(localStorage.getItem('ishtop_ratings')||'{}');
+let cvFiles=JSON.parse(localStorage.getItem('ishtop_cv')||'{}');
+let adminSection='users';
+
+function persistExtras(){
+ localStorage.setItem('ishtop_favorites',JSON.stringify(favorites));
+ localStorage.setItem('ishtop_notifications',JSON.stringify(notifications));
+ localStorage.setItem('ishtop_ratings',JSON.stringify(ratings));
+ localStorage.setItem('ishtop_cv',JSON.stringify(cvFiles));
+}
+function notify(text){
+ notifications.unshift({id:Date.now(),text,read:false,date:new Date().toLocaleString('uz-UZ')});
+ notifications=notifications.slice(0,60);persistExtras();
+}
+function isFav(id){return favorites.includes(Number(id));}
+function toggleFavorite(id){
+ if(!current){openAuth('login');toast('Sevimlilarga saqlash uchun tizimga kiring.');return;}
+ id=Number(id);favorites=isFav(id)?favorites.filter(x=>x!==id):[...favorites,id];
+ persistExtras();renderHome();if(!$('jobsView').classList.contains('hidden'))renderJobs();
+ toast(isFav(id)?'Vakansiya sevimlilarga saqlandi.':'Sevimlilardan olib tashlandi.');
+}
+renderCard=function(j){
+ const saved=isFav(j.id);
+ return `<article class="vacancy"><div style="display:flex;justify-content:space-between;gap:8px"><h3>${esc(j.title)}</h3><button class="iconbtn ${saved?'saved':''}" title="Sevimlilarga saqlash" onclick="toggleFavorite(${j.id})">${saved?'★':'☆'}</button></div>
+ <div class="company">▦ ${esc(j.company)}</div><div class="line">📍 ${esc(j.city)}</div><div class="salary">💰 ${esc(j.salary)} so'm</div><span class="pill">${esc(j.type)}</span><p>${esc(j.desc)}</p>
+ <button class="btn primary" onclick="applyJob(${j.id})">Ariza yuborish</button></article>`;
+};
+
+function addDashboardTools(){
+ const side=document.querySelector('#dashboardView .side');
+ if(!side||side.querySelector('[data-tab="favorites"]'))return;
+ const extras=[
+  ['favorites','★ Sevimli vakansiyalar'],['ai','✨ AI tavsiyalari'],['map','📍 Xarita'],['notifications','🔔 Bildirishnomalar'],['cv','📄 CV / Rezyume']verification',',['ratings','⭐ Reytinglar']
+ ];
+ extras.forEach(([tab,label])=>{let b=document.createElement('button');b.dataset.tab=tab;b.textContent=label;b.onclick=()=>dashTab(tab);side.appendChild(b);});
+}
+const originalRenderDashboard=renderDashboard;
+renderDashboard=function(){originalRenderDashboard();addDashboardTools();};
+const originalDashTab=dashTab;
+dashTab=function(tab){
+ if(!['favorites','ai','map','notifications','cv''ratings'].includes(tab)){originalDashTab(tab);return;}
+ activeDash=tab;document.querySelectorAll('.side button').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));
+ if(tab==='favorites')renderFavorites();
+ if(tab==='ai')renderAI();
+ if(tab==='map')renderMap();
+ if(tab==='notifications')renderNotifications();
+ if(tab==='cv')renderCV();
+ if(tab==='ratings')renderRatings();
+};
+function renderFavorites(){
+ const arr=jobs.filter(j=>favorites.includes(j.id));
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">★ Sevimli vakansiyalar</h2>${arr.length?'<div class="vacancies">'+arr.map(renderCard).join('')+'</div>':'<div class="empty">Hali saqlangan vakansiya yo‘q. Vakansiyalar sahifasidagi ☆ tugmasini bosing.</div>'}</div>`;
+}
+function renderAI(){
+ if(current.role!=='worker'){$('dashContent').innerHTML='<div class="panel"><h2>AI ish tavsiyalari</h2><div class="empty">Tavsiyalar ish izlovchi profili uchun mo‘ljallangan.</div></div>';return;}
+ const terms=(current.profession+' '+current.skills+' '+current.city).toLowerCase().split(/[,\s]+/).filter(x=>x.length>2);
+ const ranked=jobs.map(j=>({...j,score:terms.reduce((n,t)=>n+((j.title+' '+j.desc+' '+j.city).toLowerCase().includes(t)?1:0),0)})).sort((a,b)=>b.score-a.score);
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">✨ Sizga mos ishlar</h2><p class="muted">Demo tavsiya: profilingizdagi kasb, ko‘nikma va shahar vakansiya matni bilan solishtiriladi. Bu tashqi AI modeli emas.</p><div class="list">${ranked.slice(0,6).map(j=>`<div class="approw"><div class="grow"><h3>${esc(j.title)}</h3><p>${esc(j.company)} · ${esc(j.city)} · ${esc(j.salary)} so‘m</p></div><span class="status good">${j.score?'Moslik '+Math.min(99,65+j.score*10)+'%':'Tavsiya'}</span><button class="btn small" onclick="applyJob(${j.id})">Ariza</button></div>`).join('')}</div></div>`;
+}
+function cityCoords(city){
+ return {'Toshkent':[41.2995,69.2401],'Samarqand':[39.6542,66.9597],'Buxoro':[39.7681,64.4556],'Andijon':[40.7821,72.3442],'Jizzax':[40.1158,67.8422],'Farg‘ona':[40.3864,71.7864],"Farg'ona":[40.3864,71.7864],'Namangan':[40.9983,71.6726]}[city]||[41.2995,69.2401];
+}
+function renderMap(){
+ const city=current.city||'Toshkent',c=cityCoords(city);
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">📍 Xarita orqali ish qidirish</h2><p class="muted">Xaritada tanlangan hudud ko‘rsatiladi. Vakansiyalar ro‘yxati pastda.</p><iframe class="mapframe" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=${c[1]-0.12}%2C${c[0]-0.08}%2C${c[1]+0.12}%2C${c[0]+0.08}&layer=mapnik&marker=${c[0]}%2C${c[1]}"></iframe><div class="list" style="margin-top:14px">${jobs.filter(j=>!current.city||j.city===current.city).map(j=>`<div class="approw"><div class="grow"><h3>${esc(j.title)}</h3><p>📍 ${esc(j.city)} · ${esc(j.salary)} so‘m</p></div><button class="btn small" onclick="applyJob(${j.id})">Ariza</button></div>`).join('')||'<div class="empty">Bu hududda hozircha vakansiya yo‘q.</div>'}</div></div>`;
+}
+function renderNotifications(){
+ $('dashContent').innerHTML=`<div class="panel"><div class="secthead"><h2>🔔 Bildirishnomalar</h2><button class="btn small" onclick="notifications.forEach(n=>n.read=true);persistExtras();renderNotifications()">Hammasini o‘qilgan qilish</button></div>${notifications.length?notifications.map(n=>`<div class="notif ${n.read?'':'unread'}"><b>${esc(n.text)}</b><p class="muted" style="margin:5px 0 0;font-size:12px">${esc(n.date)} · ${n.read?'O‘qilgan':'Yangi'}</p></div>`).join(''):'<div class="empty">Hozircha bildirishnoma yo‘q.</div>'}</div>`;
+}
+function renderCV(){
+ const cv=cvFiles[current.id]||null;
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">📄 CV / Rezyume</h2><p class="muted">PDF, DOC yoki DOCX fayl tanlang. Demo versiyada fayl nomi va hajmi saqlanadi.</p><div class="dropzone"><input id="cvInput" type="file" accept=".pdf,.doc,.docx" onchange="uploadCV(this)"><p>CV faylingizni tanlang</p></div>${cv?`<div class="approw" style="margin-top:14px"><div class="grow"><h3>📎 ${esc(cv.name)}</h3><p>${esc(cv.size)} · Yuklangan ${esc(cv.date)}</p></div><button class="btn small" onclick="deleteCV()">O‘chirish</button></div>`:'<div class="empty" style="margin-top:14px">Hali CV yuklanmagan.</div>'}</div>`;
+}
+function uploadCV(input){
+ const f=input.files[0];if(!f)return;
+ if(f.size>8*1024*1024){toast('CV hajmi 8 MB dan oshmasligi kerak.');input.value='';return;}
+ const ext=f.name.split('.').pop().toLowerCase();if(!['pdf','doc','docx'].includes(ext)){toast('Faqat PDF, DOC yoki DOCX fayl qabul qilinadi.');return;}
+ cvFiles[current.id]={name:f.name,size:(f.size/1024).toFixed(1)+' KB',date:new Date().toLocaleDateString('uz-UZ')};persistExtras();renderCV();notify('CV faylingiz demo profilga biriktirildi: '+f.name);toast('CV ma’lumoti saqlandi. Demo rejimda fayl serverga yuklanmaydi.');
+}
+function deleteCV(){delete cvFiles[current.id];persistExtras();renderCV();toast('CV profildan olib tashlandi.');}
+function renderVerification(){
+ const verified=!!current.verified;
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">🛡️ Profili</h2><p class="muted">Tasdiqlangan profil boshqalarga ishonch uyg‘otadi.</p><div class="approw"><div class="grow"><h3>${verified?'Profil tasdiqlangan':'Profil hali tasdiqlanmagan'}</h3><p>${verified?'Demo tasdiq belgisi faol.':'Demo so‘rov yuborib ko‘rishingiz mumkin.'}</p></div><span class="status ${verified?'good':'warn'}">${verified?'✓ Tasdiqlangan':'Kutilmoqda'}</span></div>${!verified?'<button class="btn primary" style="margin-top:15px" onclick="requestVerification()">Verifikatsiya so‘rash</button>':'<p class="muted">Demo verifikatsiya holati yoqilgan.</p>'}<div class="notice" style="margin-top:16px">Haqiqiy shaxsni tasdiqlash uchun server tomonda hujjat tekshiruvi va admin tasdig‘i kerak. Demo hech qanday hujjatni tekshirmaydi.</div></div>`;
+}
+function requestVerification(){current.verificationPending=true;users=users.map(u=>u.id===current.id?current:u);save();notify('Verifikatsiya so‘rovi yuborildi.');renderVerification();toast('So‘rov demo admin paneliga yuborildi.');}
+function renderRatings(){
+ const mine=apps.filter(a=>a.userId===current.id&&a.status==='Qabul qilindi');
+ $('dashContent').innerHTML=`<div class="panel"><h2 style="margin-top:0">⭐ Reyting va baholar</h2><p class="muted">Ariza qabul qilinganidan keyin ish beruvchini baholash mumkin.</p>${mine.length?mine.map(a=>{let j=jobs.find(x=>x.id===a.jobId)||{};return `<div class="approw"><div class="grow"><h3>${esc(j.company||'Kompaniya')}</h3><p>${esc(j.title||'Vakansiya')}</p></div><select id="rate${a.id}" class="fullinput" style="max-width:110px"><option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option><option value="2">2 ★</option><option value="1">1 ★</option></select><button class="btn small" onclick="saveRating(${a.id})">Baholash</button></div>`}).join(''):'<div class="empty">Baholash uchun qabul qilingan arizalar yo‘q.</div>'}</div>`;
+}
+function saveRating(id){ratings[id]=Number($('rate'+id).value);persistExtras();toast('Bahoyingiz saqlandi.');}
+function openAdmin(){go('admin');renderAdmin();}
+function renderAdmin(){
+ $('adminKpis').innerHTML=`<div class="kpi"><b>${users.length}</b><span>Foydalanuvchilar</span></div><div class="kpi"><b>${jobs.length}</b><span>Vakansiyalar</span></div><div class="kpi"><b>${apps.length}</b><span>Arizalar</span></div>`;
+ adminTab(adminSection);
+}
+function adminTab(tab){
+ adminSection=tab;
+ if(tab==='users')$('adminContent').innerHTML=`<h2>Foydalanuvchilar</h2>${users.length?'<div class="list">'+users.map(u=>`<div class="approw"><div class="grow"><h3>${esc(u.name)} ${u.verified?'✓':''}</h3><p>${esc(u.email)} · ${u.role==='worker'?'Ish izlovchi':'Ish beruvchi'} · ${esc(u.city||'Manzil kiritilmagan')}</p></div>${u.verificationPending?`<button class="btn small" onclick="approveUser(${u.id})">Tasdiqlash</button>`:''}</div>`).join('')+'</div>':'<div class="empty">Hozircha foydalanuvchilar yo‘q.</div>'}`;
+ if(tab==='jobs')$('adminContent').innerHTML=`<h2>Vakansiyalar</h2><div class="list">${jobs.map(j=>`<div class="approw"><div class="grow"><h3>${esc(j.title)}</h3><p>${esc(j.company)} · ${esc(j.city)} · ${esc(j.salary)}</p></div><button class="btn small" onclick="adminDeleteJob(${j.id})">O‘chirish</button></div>`).join('')}</div>`;
+ if(tab==='reports')$('adminContent').innerHTML=`<h2>Tekshiruvlar va arizalar</h2><p class="muted">Demo admin nazorati. Haqiqiy moderatsiya serverda bajarilishi kerak.</p><div class="list">${apps.map(a=>{let j=jobs.find(x=>x.id===a.jobId)||{},u=users.find(x=>x.id===a.userId)||{};return `<div class="approw"><div class="grow"><h3>${esc(u.name||'Foydalanuvchi')} → ${esc(j.title||'Vakansiya')}</h3><p>Holat: ${esc(a.status)}</p></div><select class="fullinput" style="max-width:150px" onchange="setApplicationStatus(${a.id},this.value)">${['Yangi','Ko‘rib chiqilmoqda','Suhbatga taklif','Qabul qilindi','Rad etildi'].map(s=>`<option ${a.status===s?'selected':''}>${s}</option>`).join('')}</select></div>`}).join('')||'<div class="empty">Arizalar yo‘q.</div>'}</div>`;
+}
+function approveUser(id){let u=users.find(x=>x.id===id);if(u){u.verified=true;u.verificationPending=false;if(current&&current.id===id)current=u;save();renderAdmin();toast('Demo profil tasdiqlandi.');}}
+function adminDeleteJob(id){jobs=jobs.filter(j=>j.id!==id);save();renderHome();renderAdmin();toast('Vakansiya demo ro‘yxatdan o‘chirildi.');}
+function setApplicationStatus(id,status){let a=apps.find(x=>x.id===id);if(a){a.status=status;save();let u=users.find(x=>x.id===a.userId);if(u)notify('Arizangiz holati yangilandi: '+status);renderAdmin();}}
+const oldStartChat=startChat;
+startChat=function(kind,id){oldStartChat(kind,id);};
+const oldSendMessage=sendMessage;
+sendMessage=function(e){
+ e.preventDefault();let inp=$('messageInput'),text=inp.value.trim();if(!text||!activeChat)return;
+ chats[activeChat].push({from:current.id,text,time:new Date().toLocaleTimeString('uz-UZ',{hour:'2-digit',minute:'2-digit'})});
+ save();renderChats();
+};
+function attachChatFile(input){
+ const f=input.files[0];if(!f)return;if(f.size>5*1024*1024){toast('Fayl 5 MB dan kichik bo‘lishi kerak.');return;}
+ if(!activeChat)return;chats[activeChat].push({from:current.id,text:'📎 Fayl biriktirildi: '+f.name+' ('+(f.size/1024).toFixed(1)+' KB)',time:new Date().toLocaleTimeString('uz-UZ',{hour:'2-digit',minute:'2-digit'})});save();renderChats();toast('Fayl nomi chatga biriktirildi. Demo rejimda faylning o‘zi yuborilmaydi.');
+}
+const baseRenderChats=renderChats;
+renderChats=function(){
+ baseRenderChats();
+ const row=document.querySelector('#dashContent .sendrow');
+ if(row&&!row.querySelector('.attach')){let label=document.createElement('label');label.className='btn small attach';label.textContent='📎';label.title='Fayl biriktirish';label.innerHTML='📎 <input type="file" hidden onchange="attachChatFile(this)">';row.insertBefore(label,row.firstChild);}
+};
+// Extend candidate list with basic sorting and verification / profile details.
+showCandidates=function(id){
+ let list=apps.filter(a=>a.jobId===id);
+ if(!list.length){toast('Hozircha arizalar yo‘q.');return;}
+ let candidates=list.map(a=>({a,u:users.find(x=>x.id===a.userId)})).filter(x=>x.u);
+ candidates.sort((x,y)=>(y.u.verified?1:0)-(x.u.verified?1:0)||String(y.u.experience||'').localeCompare(String(x.u.experience||'')));
+ $('dashContent').innerHTML=`<div class="panel"><h2>Nomzodlar</h2><p class="muted">Avval tasdiqlangan profillar ko‘rsatiladi.</p><div class="list">${candidates.map(({a,u})=>`<div class="approw"><div class="grow"><h3>${esc(u.name)} ${u.verified?'✓':''}</h3><p>${esc(u.profession)} · ${esc(u.city)} · ${esc(u.salary)} so‘m</p><p>${esc(u.skills)}</p></div><span class="status">${esc(u.experience||'Tajriba kiritilmagan')}</span><button class="btn small" onclick="startChat('worker',${u.id})">Chat</button></div>`).join('')}</div></div>`;
+};
+// On successful applications create a notification for the demo account.
+const baseApplyJob=applyJob;
+applyJob=function(id){const before=apps.length;baseApplyJob(id);if(apps.length>before){notify('Yangi ariza yuborildi: '+((jobs.find(j=>j.id===id)||{}).title||'vakansiya'));}};
+</script>
+
+
+<script>
+let billing=JSON.parse(localStorage.getItem('ishtop_billing')||'[]');
+const planInfo={free:{name:'FREE',price:0,limit:2},start:{name:'START',price:49000,limit:5},business:{name:'BUSINESS',price:99000,limit:15},pro:{name:'PRO',price:199000,limit:40},enterprise:{name:'PRO',price:199000,limit:40}};
+function showPricing(){
+ ['homeView','jobsView','dashboardView','publicProfileView','adminView','pricingView'].forEach(id=>$(id)?.classList.add('hidden'));
+ $('pricingView').classList.remove('hidden');renderBilling();window.scrollTo(0,0);
+}
+function renderBilling(){
+ const box=$('billingHistory');if(!box)return;
+ const mine=billing.filter(x=>!current||x.userId===current.id);
+ box.innerHTML=mine.length?'<div class="list">'+mine.slice().reverse().map(x=>`<div class="approw"><div class="grow"><h3>${esc(x.label)}</h3><p>${esc(x.date)} · ${esc(x.method)}</p></div><b>${Number(x.amount).toLocaleString('uz-UZ')} so‘m</b><span class="status good">Demo</span></div>`).join('')+'</div>':'<div class="empty">Hozircha to‘lovlar yo‘q.</div>';
+}
+function choosePlan(plan){
+ if(!current){openAuth('register');toast('Tarif tanlash uchun avval ish beruvchi sifatida ro‘yxatdan o‘ting.');return;}
+ if(current.role!=='client'){toast('Pullik tariflar ish beruvchilar uchun. Ish izlovchilar bepul foydalanadi.');return;}
+ const info=planInfo[plan];if(!info)return;
+ if(info.price===0){current.plan=plan;current.planName=info.name;users=users.map(u=>u.id===current.id?current:u);save();toast('FREE tarifi faollashtirildi.');renderBilling();return;}
+ if(!confirm(`${info.name} tarifini ${info.price.toLocaleString('uz-UZ')} so‘m/oy narxda demo tarzida faollashtirasizmi? Haqiqiy pul yechilmaydi.`))return;
+ current.plan=plan;current.planName=info.name;current.planActivatedAt=new Date().toISOString();
+ billing.push({id:Date.now(),userId:current.id,label:info.name+' obunasi',amount:info.price,method:'Demo to‘lov',date:new Date().toLocaleString('uz-UZ'),status:'demo'});
+ localStorage.setItem('ishtop_billing',JSON.stringify(billing));
+ users=users.map(u=>u.id===current.id?current:u);save();notify(info.name+' tarifi demo rejimda faollashtirildi.');
+ toast(info.name+' tarifi demo rejimda faollashdi. Pul yechilmagan.');renderBilling();
+}
+function planLimit(){let p=current?.plan||'free';if(p==='start'&&!billing.some(x=>x.userId===current?.id&&x.label==='START obunasi')){current.plan='free';current.planName='FREE';users=users.map(u=>u.id===current.id?current:u);save();p='free';}return planInfo[p]?.limit||2;}
+const baseCreateJobMonetized=createJob;
+createJob=function(e){
+ const own=jobs.filter(j=>j.ownerId===current.id).length;
+ if(own>=planLimit()){e.preventDefault();toast(`Sizning ${current.planName||'START'} tarifingiz limiti ${planLimit()} ta vakansiya. Tarifni yangilang.`);showPricing();return;}
+ baseCreateJobMonetized(e);
+};
+const baseRenderAdminMonetized=renderAdmin;
+renderAdmin=function(){
+ baseRenderAdminMonetized();
+ const k=$('adminKpis');
+ if(k){const total=billing.reduce((s,x)=>s+Number(x.amount||0),0);k.innerHTML+=`<div class="kpi"><b>${total.toLocaleString('uz-UZ')}</b><span>Demo tushum (so‘m)</span></div>`;}
+};
+</script>
+
+
+<script>
+(function(){
+  const allowed=['classic','premium'];
+  function applyTheme(theme){
+    const selected=allowed.includes(theme)?theme:'classic';
+    document.body.dataset.theme=selected;
+    try{localStorage.setItem('ishtop_theme',selected)}catch(e){}
+    const text=document.getElementById('themeToggleText');
+    const button=document.getElementById('themeToggle');
+    if(text) text.textContent=selected==='premium'?'Ko‘k klassik':'Qora premium';
+    if(button){
+      button.setAttribute('aria-label',selected==='premium'?'Ko‘k klassik temaga o‘tish':'Qora premium temaga o‘tish');
+      button.title=selected==='premium'?'Ko‘k klassik temaga o‘tish':'Qora premium temaga o‘tish';
+    }
+  }
+  window.toggleTheme=function(){applyTheme(document.body.dataset.theme==='premium'?'classic':'premium')};
+  let saved='classic';
+  try{saved=localStorage.getItem('ishtop_theme')||'classic'}catch(e){}
+  applyTheme(saved);
+})();
+</script>
+
+</body></html>
